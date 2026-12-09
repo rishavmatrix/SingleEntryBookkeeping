@@ -1,0 +1,50 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:textAlignment="textEnd" >
+
+<LinearLayout 
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:textAlignment="textEnd" >
+    <TextView
+        android:id="@+id/debit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Debit" />
+
+    <TextView
+        android:id="@+id/credit"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:gravity="right"
+        android:text="Credit"
+        android:textAlignment="gravity" />
+    </LinearLayout>
+    
+<LinearLayout 
+    android:layout_width="fill_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:textAlignment="textEnd" >
+   
+    <TextView
+        android:id="@+id/debit_date"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Debit_date" />
+        
+    <TextView
+        android:id="@+id/credit_date"
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:gravity="right"
+        android:text="Credit_date"
+        android:textAlignment="gravity" />
+
+
+     </LinearLayout>
+
+</LinearLayout> 
