@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="seb_primary">#81C784</color>
+    <color name="seb_on_primary">#00390A</color>
+    <color name="seb_primary_container">#1B5E20</color>
+    <color name="seb_on_primary_container">#C8E6C9</color>
+
+    <color name="seb_secondary">#80CBC4</color>
+    <color name="seb_on_secondary">#003730</color>
+    <color name="seb_secondary_container">#004D40</color>
+    <color name="seb_on_secondary_container">#B2DFDB</color>
+
+    <color name="seb_background">#111412</color>
+    <color name="seb_surface">#1A1E1B</color>
+    <color name="seb_surface_variant">#252B27</color>
+    <color name="seb_on_surface">#E4E8E5</color>
+    <color name="seb_on_surface_variant">#B7C2B9</color>
+
+    <color name="seb_debit">#EF9A9A</color>
+    <color name="seb_debit_container">#4E1A1A</color>
+    <color name="seb_credit">#A5D6A7</color>
+    <color name="seb_credit_container">#173B1C</color>
+    <color name="seb_outline">#3D4740</color>
+</resources>

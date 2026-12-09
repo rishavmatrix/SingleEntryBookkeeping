@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="AppBaseTheme" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/seb_primary</item>
+        <item name="colorOnPrimary">@color/seb_on_primary</item>
+        <item name="colorPrimaryContainer">@color/seb_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/seb_on_primary_container</item>
+        <item name="colorSecondary">@color/seb_secondary</item>
+        <item name="colorOnSecondary">@color/seb_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/seb_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/seb_on_secondary_container</item>
+        <item name="android:colorBackground">@color/seb_background</item>
+        <item name="colorSurface">@color/seb_surface</item>
+        <item name="colorOnSurface">@color/seb_on_surface</item>
+        <item name="colorSurfaceVariant">@color/seb_surface_variant</item>
+        <item name="colorOnSurfaceVariant">@color/seb_on_surface_variant</item>
+        <item name="colorOutline">@color/seb_outline</item>
+    </style>
+
+    <style name="AppTheme" parent="AppBaseTheme" />
+
+</resources>
